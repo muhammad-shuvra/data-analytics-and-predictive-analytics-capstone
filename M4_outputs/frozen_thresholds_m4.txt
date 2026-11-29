@@ -1,0 +1,2 @@
+Written 2026-11-28 18:56:48.101531 before 2020-2022 were scored
+metric=f1 thresholds={('logistic', 'unweighted'): 0.23, ('logistic', 'weighted'): 0.25, ('decision_tree', 'unweighted'): 0.23, ('decision_tree', 'weighted'): 0.22, ('random_forest', 'unweighted'): 0.21, ('random_forest', 'weighted'): 0.19}
