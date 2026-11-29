@@ -4,8 +4,4 @@ Raw files are not stored here (too large). See ../docs/1_get_the_data.md for dow
 
 Licence: Statistics Canada Open Licence.
 
-Prepared dataset: `household_table.csv` (one row per household, built by notebook 01) is also not stored here. 
-
-Download it from: https://drive.google.com/file/d/1hKqMwiAFFjs3ku_oaWYMyZQffNIIUMCi/view?usp=sharing
-
-Place it in `ProcessedData/` as described in the main README.
+Prepared dataset: `household_table.csv` (one row per household, 201,171 rows and 21 columns, built by notebook 01) is stored in `../ProcessedData/`. It can also be rebuilt by running notebooks 00, 01 and 02 in order after downloading the source files.
