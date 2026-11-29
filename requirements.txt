@@ -1,0 +1,7 @@
+# Versions used for the submitted runs (Google Colab, Python 3.13.18)
+pandas==2.2.3
+scikit-learn==1.6.1
+statsmodels==0.15.0
+scipy==1.16.3
+numpy
+matplotlib
